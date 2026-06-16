@@ -1,0 +1,8 @@
+{
+  "name": "Personal Website Generator",
+  "description": "A production-ready SaaS application allowing users to register, create, edit, customize, and instantly deploy gorgeous personal websites & portfolios from professional templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
